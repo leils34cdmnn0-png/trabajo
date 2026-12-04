@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria Escolar</title>
+
+    <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <!-- Compiled and minified JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <style>
+        body{
+            background-color:#faa3e0  ;
+        }
+        h1 {
+               font-family: Arial, Helvetica, sans-serif;
+        }
+           
+         .seccion {
+             background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        input, button {
+            padding: 8px 12px;
+            margin: 5px 0;
+        }
+        
+
+    </style>
+</head>
+<body>
+
+  <script>
+        // Muestra una ventana emergente de bienvenida con un botón de Aceptar
+alert("¡Bienvenido a la Cafetería Escolar aqui podras ver nuestra informacion y  poner tus comentarios!");
+
+// Muestra la segunda ventana con la información del proyecto
+alert("¡Excelente! A continuación conocerás cómo ahora ofrecemos precios accesibles, atención amable y respetuosa para la comunidad escolar y a los demás.");
+    </script>
+
+
+    <h1>¿Quiénes somos y que haremos para la atencion en la cafeteria ?</h1>
+
+    <p>
+        Somos una nueva cafetería escolar que busca ofrecer
+        alimentos y bebidas a precios accesibles para todos
+        los alumnos, maestros y trabajadores de la escuela.
+    </p>
+
+
+    <h2>Identificación del problema</h2>
+
+    <p>
+       En nuestra institución educativa, se ha identificado una problemática constante que afecta de manera directa a los estudiantes y docentes durante el horario de receso.
+     El funcionamiento de la cafetería actual presenta deficiencias muy marcadas, empezando por los precios excesivamente elevados donde el costo de los productos y 
+       alimentos supera por completo el presupuesto real y las posibilidades económicas de la mayoría de los alumnos, convirtiendo la compra de un refrigerio en un gasto 
+       pesado. Otra problemática que también encontramos es que su servicio y trato es grosero y maleducado; el personal a cargo suele mostrar una actitud displicente,
+        con expresiones de mala gana y descortesía al atender a la comunidad, generando un ambiente muy incómodo. Además, el tiempo de espera prolongado es muchísimo, ya
+         que la lentitud en la atención provoca filas excesivamente largas que consumen prácticamente la totalidad del tiempo destinado al receso, generando frustración y estrés. A raíz de estas deficiencias, los estudiantes se enfrentan cotidianamente a una situación sumamente difícil durante su descanso, viéndose obligados a gastar la mayor parte de su dinero en un solo producto costoso
+       , o bien, quedándose todo el receso formados sin alcanzar a comprar nada o pasando sin comer de manera adecuada.
+
+    </p>
+
+    <h1>Nuestra solución</h1>
+
+    <p>
+       Implementación de precios justos y accesibles: Ofrecer un menú variado, nutritivo y económico que se adapte al bolsillo real de los alumnos. Justificación: Al reducir los costos, garantizamos que ningún miembro de la comunidad escolar se quede sin comer por falta de recursos, protegiendo la economía de las familias y asegurando que todos puedan adquirir sus alimentos.
+Viñeta Establecimiento de un servicio rápido, amable y respetuoso: Un modelo de atención ágil, eficiente y cálido, donde el personal atienda con cortesía y buena disposición. Justificación: Al agilizar los tiempos de entrega y eliminar las malas caras, la mala gana y los tratos groseros o maleducados, transformamos el receso en un espacio eficiente donde los 
+estudiantes realmente pueden descansar, ser valorados y aprovechar su tiempo libre de forma agradable.
+    </p>
+<br>
+        <p>
+            <br>
+
+            <p>
+                 <script>
+       // Pregunta a qué sector de la comunidad escolar pertenece el usuario
+let rol = prompt("¡Bienvenido a la nueva cafetería escolar! ¿Eres alumnoo eres docente?");
+
+// Preguntar con cuánto dinero cuentan para su receso
+let presupuesto = prompt("Hola " + rol + ", sabemos que antes los precios eran muy elevados. ¿Cuánto dinero traes hoy para tu receso?");
+
+// Muestra una respuesta amable, rápida y con precios accesibles
+alert("¡Con $" + presupuesto + " pesos te alcanza muy bien! Ahora tenemos precios justos y atención respetuosa para que comas bien, te sientascomoda y te concentres en tus clases.");
+    </script>
+            </p>
+    <!-- 2. FORMULARIO DE SUGERENCIAS -->
+    <div class="seccion">
+        <h2>Buzón de mejoras</h2>
+        <form onsubmit="enviarSugerenciaCafeteria(event)">
+            <input type="text" id="nombreInput" placeholder="Tu nombre" required><br>
+            <input type="text" id="sugerenciaInput" placeholder="Tu sugerencia para la cafetería" required><br>
+            <button type="submit">Enviar sugerencia</button>
+        </form>
+        <p id="mensajeAlerta"></p>
+    </div>
+    </p>
+
+
+</body>
+</html>
